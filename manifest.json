@@ -1,0 +1,9 @@
+{
+  "name": "LifeSystem Pro",
+  "short_name": "LifeSystem",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#00c6ff",
+  "icons": []
+}
